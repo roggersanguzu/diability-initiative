@@ -30,3 +30,10 @@ Profile copy is in `src/data/leadership-profiles.json`; portrait provenance is i
 For an existing installation, `node scripts/sync-thrive-team.mjs` previews the content update. Add `--apply` to save it. This fills the original two empty-portrait profiles with the verified team, sets Ibrahim Tukur's portrait on the first existing hero slide, adds the official Facebook and LinkedIn links when absent, and records portrait metadata. It preserves later profile edits and uses a concurrency guard before writing settings. New installations use the same team and hero defaults automatically.
 
 Small-screen login uses a centred form. Contact and donation dialogs stay centred, lock background scrolling, and retain internal scrolling when the viewport, keyboard, or enlarged text requires it. Card motion respects system and saved reduced-motion preferences.
+
+
+## Projects and field stories
+
+The home page shows two project cards per page, with category filters, two-image controls, a project dialog, and a prefilled partnership enquiry. The starter stories summarize documented Hadejia mentorship, Niamey career guidance, and Nigerian Sign Language Convention participation from [Thrive's official updates](https://www.linkedin.com/company/e2einitiative/). The classroom image comes from the old website's activity gallery. Captions distinguish this archive image from team portraits; neither is presented as an event-specific photograph.
+
+Signed-in publishing administrators and the super administrator can manage projects under **Projects**. Saves are authenticated, validated, and stored in MongoDB platform settings. Image uploads use Cloudinary. Source defaults live in `src/lib/projects.ts`; saved projects take precedence, including an empty list when all projects are unpublished.

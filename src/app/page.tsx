@@ -11,5 +11,5 @@ export default async function Home() {
  {"@type":"WebSite","@id":`${siteUrl}/#website`,url:siteUrl,name:"Thrive Disability Initiative",publisher:{"@id":`${siteUrl}/#organization`},inLanguage:"en"},
  {"@type":"FAQPage","@id":`${siteUrl}/#faq`,mainEntity:faqs.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}
  ]};
- return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structured).replace(/</g,'\\u003c')}}/><ThriveSite leaders={settings?.leaders} socials={settings?.socials} heroSlides={settings?.heroSlides} posts={posts.filter(p=>!p.catalogue).slice(0,6)}/></>;
+ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structured).replace(/</g,'\\u003c')}}/><ThriveSite projects={settings?.projects} leaders={settings?.leaders} socials={settings?.socials} heroSlides={settings?.heroSlides} posts={posts.filter(p=>!p.catalogue).slice(0,6)}/></>;
 }

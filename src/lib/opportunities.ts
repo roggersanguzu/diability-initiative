@@ -1,3 +1,4 @@
+import {defaultProjects,validateProjects,type Project} from './projects';
 import {defaultLeadership,validateLeadership,type Leader} from "@/data/leadership";
 import { getDatabase } from "./db";
 import {defaultHeroSlides,validateHeroSlides,type HeroSlide} from "./hero-slides";
@@ -14,7 +15,7 @@ export type Opportunity = {
   checkedAt?: string; deadlineNote?: string; amount?: string; catalogue?: boolean; deleted?: boolean;
 };
 export type Social = { name: string; url: string };
-export type PlatformSettings = { socials: Social[]; heroSlides?: HeroSlide[]; leaders?:Leader[] };
+export type PlatformSettings = { socials: Social[]; heroSlides?: HeroSlide[]; leaders?:Leader[]; projects?:Project[] };
 export const defaultSettings: PlatformSettings = {
   socials: [{ name: "WhatsApp", url: "https://wa.me/2347012257138" }, { name: "LinkedIn", url: "https://www.linkedin.com/company/e2einitiative/" }, { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61590989300842" }],
 };
@@ -38,7 +39,7 @@ export async function getPlatformSettings(): Promise<PlatformSettings> {
   const db = await getDatabase();
   if (!db) return defaultSettings;
   const settings = await db.collection("platform_settings").findOne({ key: "dream-alive" });
-  return settings ? { socials: settings.socials || [], leaders:validateLeadership(settings.leaders)===null?settings.leaders:defaultLeadership, heroSlides: validateHeroSlides(settings.heroSlides) === null ? settings.heroSlides : defaultHeroSlides } : {...defaultSettings,heroSlides:defaultHeroSlides};
+  return settings ? { socials: settings.socials || [], projects:validateProjects(settings.projects)===null?settings.projects:defaultProjects, leaders:validateLeadership(settings.leaders)===null?settings.leaders:defaultLeadership, heroSlides: validateHeroSlides(settings.heroSlides) === null ? settings.heroSlides : defaultHeroSlides } : {...defaultSettings,heroSlides:defaultHeroSlides};
 }
 export function safeUrl(value: unknown) {
   if (typeof value !== "string" || value.length > 2048) return false;
