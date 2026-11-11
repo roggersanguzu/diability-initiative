@@ -19,3 +19,14 @@ Environment files and temporary artifacts are excluded from Git. Never commit cr
 - `npx playwright test tests/e2e/thrive.spec.ts tests/e2e/thrive-admin.spec.ts`
 
 See [the implementation guide](docs/thrive.md) for storage, permissions, content editing, source verification, and donation limitations. Donations currently create an enquiry; live payment collection requires the organization's verified payment-provider setup.
+
+
+## Leadership content
+
+The nine named profiles and portraits were verified against [Thrive's official website](https://www.thrivedisabilityinitiative.org/) on 11 November 2026. The site loads its current team data asynchronously; its initial fallback contains only two founders and placeholder images. The directory uses the current named portraits, stored in Cloudinary, and groups roles by responsibility. It does not assert individual reporting relationships.
+
+Profile copy is in `src/data/leadership-profiles.json`; portrait provenance is in `src/data/leadership-media.json`. Published MongoDB settings take precedence over defaults. Super administrators can edit profiles, roles, tiers, portraits, and hero slide order in the workspace.
+
+For an existing installation, `node scripts/sync-thrive-team.mjs` previews the content update. Add `--apply` to save it. This fills the original two empty-portrait profiles with the verified team, sets Ibrahim Tukur's portrait on the first existing hero slide, adds the official Facebook and LinkedIn links when absent, and records portrait metadata. It preserves later profile edits and uses a concurrency guard before writing settings. New installations use the same team and hero defaults automatically.
+
+Small-screen login uses a centred form. Contact and donation dialogs stay centred, lock background scrolling, and retain internal scrolling when the viewport, keyboard, or enlarged text requires it. Card motion respects system and saved reduced-motion preferences.

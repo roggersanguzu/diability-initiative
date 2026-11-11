@@ -1,9 +1,7 @@
 export type Leader={id:string;name:string;role:string;tier:string;bio:string;focus:string;image:string};
-/** Names and roles checked against the organization's public site, 9 November 2026. */
-export const defaultLeadership:Leader[]=[
- {id:'muntari-liman',name:'Muntari Liman',role:'Co-Founder',tier:'Founding leadership',bio:'Muntari’s work centres on disability rights, community-led advocacy, and removing barriers to inclusion.',focus:'Disability rights & inclusive communities',image:''},
- {id:'ibrahim-tukur',name:'Ibrahim Tukur',role:'Co-Founder',tier:'Founding leadership',bio:'Ibrahim advocates for economic empowerment and social justice, creating pathways for persons with disabilities to participate and lead.',focus:'Economic empowerment & social justice',image:''},
-];
+import profiles from './leadership-profiles.json';
+/** Named profiles verified on Thrive's official site, 11 November 2026. */
+export const defaultLeadership:Leader[]=profiles;
 export function validateLeadership(value:unknown):string|null{
  if(!Array.isArray(value)||value.length<1||value.length>20)return 'Provide between one and twenty leadership profiles.';
  const ids=new Set<string>();

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "muntari-liman",
+    "name": "Mutari Liman",
+    "role": "Co-founder & Executive Director",
+    "tier": "Founding leadership",
+    "focus": "Disability rights & inclusive communities",
+    "bio": "Mutari is a disability rights advocate, social entrepreneur, and co-founder of Thrive. His work brings together inclusive education, leadership development, and economic empowerment. He holds a degree in Special Education and Geography from Bayero University Kano and is a YALI Regional Leadership Centre West Africa alumnus. He works to expand opportunities for persons with disabilities to participate in community life.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400119/thrive-disability/leadership/brreinqbnzwsigdxlivh.jpg"
+  },
+  {
+    "id": "ibrahim-tukur",
+    "name": "Ibrahim Tukur",
+    "role": "Co-founder & Program Manager",
+    "tier": "Founding leadership",
+    "focus": "Inclusive education & youth leadership",
+    "bio": "Ibrahim is a special educator, youth leader, education journalist, and disability inclusion advocate. A Mandela Rhodes Scholar and YALI fellow, he studies Disability Studies at the University of Cape Town. He serves as Head Master of Dambo Tukur School for the Deaf. His work connects rural outreach, access to education, mentorship, and opportunities for persons with disabilities to lead.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400123/thrive-disability/leadership/igjfbwxgpl2ac0djqlpi.jpg"
+  },
+  {
+    "id": "abubakar-umar",
+    "name": "Abubakar Umar",
+    "role": "Operations Manager",
+    "tier": "Operations & capacity building",
+    "focus": "Inclusive education & program delivery",
+    "bio": "Abubakar is a special educator and disability rights advocate with experience in teaching and disability inclusion. A 2023 Mandela Washington Fellowship alumnus, he supports deaf education and inclusive curriculum development. His work includes sign language interpreter training, disability inclusion facilitation, and partnerships that strengthen access to education.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400128/thrive-disability/leadership/cr1s7i3ndsij0ubjahfo.jpg"
+  },
+  {
+    "id": "ibrahim-sani-adam",
+    "name": "Ibrahim Sani Adam",
+    "role": "Capacity Building & Training Manager",
+    "tier": "Operations & capacity building",
+    "focus": "Training, mentorship & community development",
+    "bio": "Ibrahim is a disability inclusion advocate, educator, and community development practitioner. He holds qualifications in Criminology and Security Studies, Special Education, and Social Studies. A co-founder of Deafpreneurs Africa, he brings experience in mentorship, youth development, capacity building, and disability rights advocacy to his work on inclusive development.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400131/thrive-disability/leadership/dhzwllkuvr4umhgv7kft.jpg"
+  },
+  {
+    "id": "amina-nasir",
+    "name": "Amina Nasir",
+    "role": "Director of Gender Equality and Inclusion",
+    "tier": "Specialist directors",
+    "focus": "Gender equality & meaningful participation",
+    "bio": "Amina is a disability inclusion advocate, entrepreneur, and emerging leader. A certified disability inclusion facilitator, she champions the empowerment of women and girls and equal opportunities for persons with disabilities. Alongside her studies in Entrepreneurship, she supports advocacy for accessibility, education, economic empowerment, and social inclusion.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400132/thrive-disability/leadership/dizbkntrlawtsxac221k.jpg"
+  },
+  {
+    "id": "ibrahim-lawal",
+    "name": "Ibrahim Lawal",
+    "role": "Director of Ethics, Accountability and M&E",
+    "tier": "Specialist directors",
+    "focus": "Accountability & inclusive social impact",
+    "bio": "Ibrahim is a deaf education reformer, Creative Visions Ambassador, and social impact leader. He holds a degree in Special Education and has worked with learners, university students, educators, and families of children with hearing impairments. His advocacy promotes dignity, education, health, and meaningful participation, particularly within the Deaf community.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400133/thrive-disability/leadership/mggnnjoq92jmddzoq2eo.jpg"
+  },
+  {
+    "id": "haulat-khamis",
+    "name": "Haulat Khamis",
+    "role": "Director of Finances and Resources Mobilization",
+    "tier": "Specialist directors",
+    "focus": "Resources, education & community support",
+    "bio": "Haulat is a special education teacher and certified disability inclusion facilitator. She holds an NCE in Special Education and Social Studies and has served as Secretary General of the Deaf Women Association of Nigeria, Kano State Chapter. Her volunteering includes inclusive classroom support, distributing learning materials, and creating reading activities for children.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400134/thrive-disability/leadership/oytwh3przurb1ybtdtmp.jpg"
+  },
+  {
+    "id": "abdulrashid-abdulwahab",
+    "name": "Abdulrashid Abdulwahab",
+    "role": "Director of Publicity and Media",
+    "tier": "Specialist directors",
+    "focus": "Accessible communication & advocacy",
+    "bio": "Abdulrashid is a disability rights and SDGs advocate, student leader, entrepreneur, and volunteer. He studies Special Education and English Language at Umaru Musa Yar'adua University, Katsina. His experience spans student leadership, campus media, and sign language recognition campaigns. He promotes accessible education and meaningful participation through advocacy and communication.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400135/thrive-disability/leadership/z82rbmcmmczv746de2wh.jpg"
+  },
+  {
+    "id": "ahmed-musa-zubairu",
+    "name": "Ahmed Musa Zubairu",
+    "role": "Country Representative of Niger",
+    "tier": "Country representation",
+    "focus": "Deaf education & sign language access",
+    "bio": "Ahmed is a disability inclusion advocate, special educator, and sign language promoter working on accessible education and communication in Niger. He holds an NCE in Special Education and English. His training and volunteering with American Corners in Maradi and Zinder connect digital literacy, sign language education, and support for deaf learners and their families.",
+    "image": "https://res.cloudinary.com/dxminf75u/image/upload/f_auto,q_auto,c_limit,w_1400/v1794400137/thrive-disability/leadership/hvzuugcgsxzke0jandgd.jpg"
+  }
+]

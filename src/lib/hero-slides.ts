@@ -1,11 +1,12 @@
 import media from '@/data/thrive-media.json';
+import leadershipMedia from '@/data/leadership-media.json';
 
 export type HeroSlide = {
   id: string; eyebrow: string; title: string; highlight: string; description: string;
   image: string; imageAlt: string; buttonLabel: string; buttonHref: string;
 };
 export const defaultHeroSlides: HeroSlide[] = [
-  {id:'possibility',eyebrow:'ABILITY. OPPORTUNITY. POSSIBILITY.',title:'A world where\neveryone can',highlight:'thrive.',description:'Potential has no limits. Opportunity shouldn’t either. We empower persons with disabilities with the skills, confidence, and support to build a future of their own.',image:media[7].url,imageAlt:'A smiling member of the Thrive community',buttonLabel:'Discover our work',buttonHref:'/#programs'},
+  {id:'possibility',eyebrow:'ABILITY. OPPORTUNITY. POSSIBILITY.',title:'A world where\neveryone can',highlight:'thrive.',description:'Potential has no limits. Opportunity shouldn’t either. We empower persons with disabilities with the skills, confidence, and support to build a future of their own.',image:leadershipMedia[1].url,imageAlt:'Ibrahim Tukur, Co-founder and Program Manager of Thrive Disability Initiative',buttonLabel:'Discover our work',buttonHref:'/#programs'},
   {id:'independence',eyebrow:'SKILLS TODAY. POSSIBILITIES TOMORROW.',title:'Build confidence.\nUnlock your',highlight:'potential.',description:'Practical skills, personal guidance, and a community that believes in you. Explore pathways to greater independence and meaningful participation.',image:media[4].url,imageAlt:'Portrait from the Thrive community collection',buttonLabel:'Explore our programs',buttonHref:'/#programs'},
   {id:'together',eyebrow:'NOTHING ABOUT US, WITHOUT US.',title:'A shared voice.\nAn inclusive',highlight:'future.',description:'Led by lived experience and strengthened by collaboration. Join us in building communities where persons with disabilities help shape what comes next.',image:media[0].url,imageAlt:'Portrait from the organization’s shared photo collection',buttonLabel:'Meet our community',buttonHref:'/#community'},
 ];

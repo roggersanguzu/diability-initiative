@@ -16,7 +16,7 @@ export type Opportunity = {
 export type Social = { name: string; url: string };
 export type PlatformSettings = { socials: Social[]; heroSlides?: HeroSlide[]; leaders?:Leader[] };
 export const defaultSettings: PlatformSettings = {
-  socials: [{ name: "WhatsApp", url: "https://wa.me/2347012257138" }],
+  socials: [{ name: "WhatsApp", url: "https://wa.me/2347012257138" }, { name: "LinkedIn", url: "https://www.linkedin.com/company/e2einitiative/" }, { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61590989300842" }],
 };
 
 export async function getOpportunities(includeDrafts = false): Promise<Opportunity[]> {
