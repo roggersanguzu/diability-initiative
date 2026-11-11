@@ -1,0 +1,5 @@
+﻿import {getOpportunities} from '@/lib/opportunities';
+import {siteUrl} from '@/lib/site-url';
+export const dynamic='force-dynamic';
+function xml(s:string){return s.replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));}
+export async function GET(){const posts=await getOpportunities();const items=posts.slice(0,30).map(p=>`<item><title>${xml(p.title)}</title><link>${xml(siteUrl+'/opportunities/'+p.id)}</link><guid>${xml(siteUrl+'/opportunities/'+p.id)}</guid><description>${xml(p.summary)}</description><pubDate>${new Date(p.createdAt).toUTCString()}</pubDate><category>${xml(p.category)}</category></item>`).join('');return new Response(`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Thrive Disability Initiative</title><link>${xml(siteUrl)}</link><description>Programs, news, events, and impact stories from Thrive Disability Initiative.</description><language>en</language>${items}</channel></rss>`,{headers:{'Content-Type':'application/rss+xml; charset=utf-8','Cache-Control':'public, max-age=300'}});}
