@@ -37,3 +37,6 @@ Small-screen login uses a centred form. Contact and donation dialogs stay centre
 The home page shows two project cards per page, with category filters, two-image controls, a project dialog, and a prefilled partnership enquiry. The starter stories summarize documented Hadejia mentorship, Niamey career guidance, and Nigerian Sign Language Convention participation from [Thrive's official updates](https://www.linkedin.com/company/e2einitiative/). The classroom image comes from the old website's activity gallery. Captions distinguish this archive image from team portraits; neither is presented as an event-specific photograph.
 
 Signed-in publishing administrators and the super administrator can manage projects under **Projects**. Saves are authenticated, validated, and stored in MongoDB platform settings. Image uploads use Cloudinary. Source defaults live in `src/lib/projects.ts`; saved projects take precedence, including an empty list when all projects are unpublished.
+
+
+Hero portraits fill their frames. Ibrahim Tukur is the first slide and Mutari Liman is the second in the verified starter sequence. The headline has a short writing effect with a complete accessible name throughout. Text and photo motion respects device and saved reduced-motion preferences.

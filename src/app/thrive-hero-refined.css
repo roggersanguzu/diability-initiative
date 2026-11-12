@@ -1,0 +1,33 @@
+﻿/* A compact hero with clear hierarchy, full-frame portraits, and finite motion. */
+.thrive-hero .hero-editorial-layout{min-height:550px;gap:48px;padding-top:48px;padding-bottom:44px;align-items:center}
+.thrive-hero .thrive-hero-copy{max-width:445px;animation:none}
+.thrive-hero h1{font-size:clamp(39px,3.9vw,54px);line-height:1.13;letter-spacing:-1.8px;margin:24px 0 22px;font-weight:500}
+.hero-title-visual,.thrive-hero .hero-title-line{display:block}
+.thrive-hero .hero-written-word{display:block;white-space:normal;font-style:normal}
+.hero-written-word>span{display:inline-block}
+.thrive-hero-copy>p{max-width:420px;font-size:13px;line-height:1.85}
+.thrive-hero .thrive-hero-actions{margin-top:25px;gap:22px;flex-wrap:wrap}
+.thrive-hero .thrive-button{font-size:11px;padding:12px 18px}
+.thrive-hero .thrive-text-button{font-size:11px}
+.thrive-hero .hero-evidence{margin-top:29px;padding-top:20px;gap:15px}
+.thrive-hero .hero-evidence strong{font-size:27px;line-height:1.4}
+.thrive-hero .hero-evidence>a>span{font-size:9px;line-height:1.6}
+.thrive-hero-photograph{inset:28px 6% 90px 53%;animation:none;overflow:hidden;border-radius:14px}
+.thrive-hero-photograph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 27%;filter:none}
+.thrive-hero .hero-editorial-caption{position:absolute;right:0;bottom:24px;margin:0;align-self:end}
+.thrive-hero .hero-editorial-caption>a{font-size:9px;padding:7px 11px;background:#0a2443eb;border-color:#9db9db}
+.thrive-hero[data-hero-motion=on] .hero-title-line{animation:hero-line-arrive .65s cubic-bezier(.2,.65,.3,1) both;animation-delay:var(--line-delay,0s)}
+.thrive-hero[data-hero-motion=on] .hero-written-word>span{animation:hero-letter-write .12s steps(1,end) both;animation-delay:var(--letter-delay,0s)}
+.thrive-hero[data-hero-motion=on] .hero-written-word:after{content:'';display:inline-block;width:2px;height:.7em;background:#a8cbfb;margin-left:7px;vertical-align:baseline;animation:hero-writing-caret .55s step-end 4 both}
+.thrive-hero[data-hero-motion=on] .thrive-hero-photograph img{animation:hero-photo-settle 2.4s cubic-bezier(.2,.65,.3,1) both}
+.thrive-hero[data-hero-motion=on] .thrive-hero-copy>p,.thrive-hero[data-hero-motion=on] .thrive-hero-actions{animation:hero-line-arrive .6s ease both;animation-delay:.2s}
+@keyframes hero-line-arrive{from{opacity:0;transform:translateY(12px);clip-path:inset(0 0 15% 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@keyframes hero-letter-write{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+@keyframes hero-writing-caret{0%,45%{opacity:1}46%,100%{opacity:0}}
+@keyframes hero-photo-settle{from{opacity:.75;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}
+@media(max-width:1100px){.thrive-hero h1{font-size:45px}.thrive-hero .hero-editorial-layout{min-height:540px;gap:35px}.thrive-hero-photograph{left:53%;right:6%}.thrive-hero .hero-evidence strong{font-size:25px}}
+@media(max-width:750px){.thrive-hero .hero-editorial-layout{min-height:0;padding-top:36px;padding-bottom:28px}.thrive-hero .thrive-hero-copy{max-width:540px}.thrive-hero h1{font-size:42px;letter-spacing:-1.3px;margin:21px 0 18px}.thrive-hero-copy>p{max-width:490px;font-size:13px}.thrive-hero-photograph{position:relative;inset:auto;width:88%;height:350px;margin:0 auto 23px;border-radius:12px}.thrive-hero-photograph img{object-position:center 25%}.thrive-hero .hero-evidence{margin-top:24px;padding-top:18px;max-width:470px}.thrive-hero .hero-editorial-caption{display:none}.thrive-hero .thrive-hero-bottom{padding-block:15px}}
+@media(max-width:480px){.thrive-hero h1{font-size:37px;letter-spacing:-1.15px;line-height:1.14}.thrive-hero .hero-editorial-layout{padding-top:31px;padding-bottom:25px}.thrive-hero .thrive-hero-copy>p{font-size:12px;line-height:1.85}.thrive-hero .thrive-hero-actions{gap:17px;margin-top:23px}.thrive-hero .thrive-text-button{font-size:10px}.thrive-hero .thrive-button{font-size:10px;padding:11px 15px}.thrive-hero .hero-evidence strong{font-size:25px}.thrive-hero .hero-evidence>a>span{font-size:8px}.thrive-hero-photograph{height:310px}.thrive-hero .thrive-eyebrow{font-size:7px;letter-spacing:1.2px}}
+@media(prefers-reduced-motion:reduce){.thrive-hero *,.thrive-hero *:after{animation:none!important;transition:none!important}.hero-written-word:after{display:none!important}}
+html[data-reduced-motion=true] .thrive-hero *,html[data-reduced-motion=true] .thrive-hero *:after{animation:none!important;transition:none!important}
+html[data-reduced-motion=true] .hero-written-word:after{display:none!important}

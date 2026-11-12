@@ -8,6 +8,7 @@ import "./refinements.css";
 import "./thrive.css";
 import "./thrive-editorial.css";
 import "./thrive-polish.css";
+import "./thrive-hero-refined.css";
 import ScrollMotion from "@/components/ui/scroll-motion";
 import ExperienceProvider from "@/components/ui/experience-provider";
 const inter = localFont({ src: "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2", variable: "--font-manrope", display: "swap" });
